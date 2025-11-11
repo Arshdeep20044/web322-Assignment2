@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>404 Not Found</title>
+  <link rel="stylesheet" href="/css/main.css" />
+</head>
+<body>
+  <%- include('partials/navbar', { page: '' }) %>
+
+  <section class="hero bg-base-200 p-20 text-center">
+    <div>
+      <h1 class="text-5xl font-bold text-red-500">404 ❌</h1>
+      <p class="mt-4 text-xl"><%= message %></p>
+      <a href="/" class="btn btn-success mt-6">Go Home</a>
+    </div>
+  </section>
+
+  <%- include('partials/footer') %>
+</body>
+</html>

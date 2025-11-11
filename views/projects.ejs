@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Projects | Climate Solutions</title>
+  <link rel="stylesheet" href="/css/main.css">
+</head>
+<body class="bg-gray-50 text-gray-900 flex flex-col min-h-screen">
+
+  <!-- Header -->
+  <%- include("partials/header") %>
+
+  <!-- Main Section -->
+  <main class="flex-grow container mx-auto px-6 py-10">
+    <h1 class="text-3xl font-bold text-green-700 text-center mb-10">
+      Our Featured Projects 🌱
+    </h1>
+
+    <div class="grid gap-8 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+      <% projects.forEach(project => { %>
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition">
+          <!-- ✅ Corrected image key -->
+          <img 
+            src="<%= project.image || project.feature_img_url %>" 
+            alt="<%= project.title %>" 
+            class="h-48 w-full object-cover"
+            onerror="this.src='/images/default.jpg';"
+          >
+          <div class="p-5">
+            <h2 class="text-xl font-semibold text-green-700 mb-2">
+              <%= project.title %>
+            </h2>
+            <p class="text-gray-700 mb-3">
+              <%= project.description %>
+            </p>
+            <a 
+              href="/solutions/projects/<%= project.id %>" 
+              class="text-green-600 hover:underline">
+              Read More →
+            </a>
+          </div>
+        </div>
+      <% }) %>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <%- include("partials/footer") %>
+
+</body>
+</html>

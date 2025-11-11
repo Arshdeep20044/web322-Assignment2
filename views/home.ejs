@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | Climate Solutions</title>
+    <link rel="stylesheet" href="/css/main.css" />
+  </head>
+
+  <body class="bg-gray-50 text-gray-900 flex flex-col min-h-screen">
+    <!-- Header -->
+    <%- include('partials/header.ejs') %>
+
+    <!-- Hero Section -->
+    <main class="flex-grow flex flex-col justify-center items-center text-center px-6 mt-10">
+      <h1 class="text-4xl md:text-5xl font-bold text-green-700 mb-4">
+        Welcome to Climate Solutions 🌍
+      </h1>
+
+      <p class="text-gray-700 mb-8 max-w-2xl">
+        Explore innovative projects and ideas helping to fight climate change and build a sustainable future.
+      </p>
+
+      <a href="/solutions/projects"
+         class="bg-green-600 hover:bg-green-700 text-white font-semibold py-3 px-6 rounded-lg shadow-md transition duration-200">
+        View All Projects
+      </a>
+    </main>
+
+    <!-- Footer -->
+    <%- include('partials/footer.ejs') %>
+  </body>
+</html>
